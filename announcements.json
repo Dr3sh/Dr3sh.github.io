@@ -1,5 +1,17 @@
 {
   "schemaVersion": 1,
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "ann_2958af",
+      "title": "Nuevo Anuncio",
+      "body": "Descripción del anuncio",
+      "color": "#F97316",
+      "bodyColor": "#FFFFFF",
+      "imageUrl": "",
+      "showInChat": true,
+      "showInHud": true,
+      "hudDurationSeconds": 15
+    }
+  ],
   "missions": []
 }
