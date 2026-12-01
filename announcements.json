@@ -1,5 +1,17 @@
 {
   "schemaVersion": 1,
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "ann_cb49d0",
+      "title": "Reinicio",
+      "body": "Reinicio en 1 minuto",
+      "color": "#F97316",
+      "bodyColor": "#FFFFFF",
+      "imageUrl": "",
+      "showInChat": false,
+      "showInHud": true,
+      "hudDurationSeconds": 15
+    }
+  ],
   "missions": []
 }
