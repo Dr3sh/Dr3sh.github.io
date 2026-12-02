@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "ann_d8b1dc",
+      "title": "INFO",
+      "body": "Recuerden que con el boton rojo a la izquierda del libro cuando abren su inventario pueden abrir el radar de biomas y pokémon, donde a cambio de fichas (las cuales consiguen capturando pokémon de distintas especies) pueden localizar biomas específicos!",
+      "color": "#F97316",
+      "bodyColor": "#FFFFFF",
+      "imageUrl": "",
+      "showInChat": false,
+      "showInHud": true,
+      "hudDurationSeconds": 15
+    },
+    {
       "id": "ann_cb49d0",
       "title": "Reinicio",
       "body": "Reinicio en 1 minuto",
