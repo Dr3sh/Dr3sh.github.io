@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "ann_715191",
+      "title": "Mantenimiento por 10 minutos",
+      "body": "El servidor se apagará en 3 minu",
+      "color": "#F97316",
+      "bodyColor": "#FFFFFF",
+      "imageUrl": "",
+      "showInChat": false,
+      "showInHud": true,
+      "hudDurationSeconds": 180
+    },
+    {
       "id": "ann_b53074",
       "title": "Reinicio",
       "body": "Reinicio en 2 min",
