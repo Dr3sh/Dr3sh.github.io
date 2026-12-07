@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "ann_fcfbb0",
+      "title": "ANUNCIO",
+      "body": "Las misiones diarias volvieron!",
+      "color": "#F97316",
+      "bodyColor": "#FFFFFF",
+      "imageUrl": "",
+      "showInChat": true,
+      "showInHud": true,
+      "hudDurationSeconds": 10
+    },
+    {
       "id": "ann_461cc1",
       "title": "Mantenimiento",
       "body": "El servidor se apagará en 1 minu",
