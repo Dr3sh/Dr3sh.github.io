@@ -165,6 +165,19 @@
   ],
   "versions": [
     {
+      "id": "desgraciamon3-2-2-1",
+      "server": "desgraciamon3",
+      "title": "Desgraciamon 3 2.2.1",
+      "version": "2.2.1",
+      "link": "https://github.com/ramirezjeider28-alt/modpack-versions/releases/download/desgraciamon3-v2.2.1/desgraciamon3-2.2.1.zip",
+      "manifest": "https://github.com/ramirezjeider28-alt/modpack-versions/releases/download/desgraciamon3-v2.2.1/manifest.json",
+      "sha256": "3eade3a4287993647c7d9ec0d5f3ed160b428ceaab71752db50c059d1c4547f9",
+      "description": "",
+      "published_at": "2026-12-08",
+      "size_mb": 844.9,
+      "status": "active"
+    },
+    {
       "id": "desgraciamon3-2-1-1",
       "server": "desgraciamon3",
       "title": "Desgraciamon 3 2.1.1",
@@ -793,7 +806,7 @@
     }
   ],
   "launcher_refresh_mode": "automatic",
-  "launcher_refresh_id": "2026-12-05T14:48:33.862Z",
+  "launcher_refresh_id": "2026-12-08T20:16:24.895Z",
   "maintenance_mode": false,
   "maintenance_message": "que vinite a hacer aquí averiguador",
   "testing_mode": false,
